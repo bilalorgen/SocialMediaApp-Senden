@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Senden",
+    "slug": "senden",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.senden.app"
+    },
+    "android": {
+      "package": "com.senden.app"
+    }
+  }
+}
